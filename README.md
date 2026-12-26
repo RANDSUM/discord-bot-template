@@ -46,3 +46,7 @@ Run `bun run register` again after you add or change a command.
 
 Credit welcome: show the
 [Dice by RANDSUM](https://randsum.dev/games/built-with/) mark on your site.
+
+## Keep it current
+
+This repository is a GitHub template: press **Use this template** to start your own bot. Its CI runs the starter against the newest `@randsum` packages every week, and Dependabot moves the pins when a new major ships.
