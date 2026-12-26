@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # Keeps the @randsum pins on the newest major, so a copy of this starter
+  # begins on current packages.
+  - package-ecosystem: 'bun'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    cooldown:
+      default-days: 7
+    groups:
+      randsum:
+        patterns: ['@randsum/*']
+      minor-patch:
+        update-types: ['minor', 'patch']
+        exclude-patterns: ['@randsum/*']
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    cooldown:
+      default-days: 7
