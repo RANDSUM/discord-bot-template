@@ -10,7 +10,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@discordjs/builders": "1.15.0",
+    "@discordjs/builders": "1.16.0",
     "@randsum/discord": "^11.0.0",
     "@randsum/games": "^11.0.0",
     "@randsum/roller": "^11.0.0"
